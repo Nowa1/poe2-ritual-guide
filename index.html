@@ -1,0 +1,214 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoE 2 Ritual Loot Catalog</title>
+<style>
+:root{--bg:#171614;--panel:#24211e;--panel2:#2e2924;--gold:#e8bd70;--muted:#bdb2a3;--line:#514536;--text:#eee7dc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#30261f 0,#171614 60%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:42px 20px 26px;text-align:center;border-bottom:1px solid var(--line)}h1{font-size:clamp(28px,5vw,46px);margin:0;color:var(--gold);letter-spacing:.04em}header p{color:var(--muted);max-width:780px;margin:12px auto 0}
+main{max-width:1180px;margin:auto;padding:24px 18px 60px}.notice{background:#33271f;border:1px solid #765b36;padding:14px 16px;border-radius:12px;margin:0 0 22px;color:#ead7b8}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px 14px;cursor:pointer}button.active{background:#634729;border-color:var(--gold);color:#fff2d5}
+input{width:100%;background:#211f1c;border:1px solid var(--line);color:var(--text);padding:13px 15px;border-radius:10px;font:inherit;margin-bottom:16px}
+section{margin-top:30px}h2{color:var(--gold);font-size:23px;margin:0 0 6px}.hint{color:var(--muted);margin:0 0 14px}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:rgba(30,28,25,.92)}table{width:100%;border-collapse:collapse;min-width:820px}th{text-align:left;background:#403326;color:#f4d79f;font-size:12px;text-transform:uppercase;letter-spacing:.05em}td,th{padding:11px 12px;border-bottom:1px solid #443a30;vertical-align:middle}tbody tr:hover{background:#332b23}td{font-size:13px}.item{display:flex;align-items:center;gap:10px;min-width:210px}.item b{display:block;color:#f0d5a0}small{display:block;color:var(--muted);font-size:11px}.icon{width:48px;flex:none}.icon svg{width:44px;height:52px;display:block;filter:drop-shadow(0 2px 3px #000)}.uniqueIcon{width:44px;height:48px;border:1px solid #d8a65d;border-radius:9px;display:grid;place-items:center;color:#f0c875;background:linear-gradient(135deg,#54333b,#241c2d);font-size:25px}
+.price{font-weight:700;color:#f0ca82;white-space:nowrap}.pill{display:inline-block;border:1px solid #78613e;color:#e9d19c;border-radius:99px;padding:2px 8px;font-size:11px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px}.card h3{margin:0 0 5px;color:var(--gold);font-size:16px}.card p{margin:5px 0;color:var(--muted);font-size:13px}
+footer{margin-top:35px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px}a{color:#f1c77c}.hidden{display:none}.count{color:var(--muted);font-size:12px;margin:8px 0}
+@media(max-width:650px){header{padding-top:28px}main{padding:18px 10px}td,th{padding:9px}}
+</style></head><body>
+<header><h1>RITUAL / LOOT CATALOG</h1><p>Path of Exile 2 · Conquerors of Wraeclast 1.0<br>Каталог оменов, уникальных предметов за Tribute и боссовых наград</p></header>
+<main>
+<div class="notice"><b>Важно про уникалки за Tribute:</b> Favours могут предлагать случайные уникальные предметы из общего пула игры. Поэтому фиксированного полного списка уникалок Ритуала нет. Цена уникалки определяется её названием, роллом, corruption и платформой. Ниже отдельно показаны случайные Favours, chase-цели и предметы боссов.</div>
+<nav><button class="active" data-filter="all">Всё</button><button data-filter="omen">Омены-книжки</button><button data-filter="unique">Уникальные предметы</button></nav>
+<input id="search" placeholder="Поиск: Omen of Chance, Headhunter, Ingenuity...">
+<section id="omenSection"><h2>Омены-книжки</h2><p class="hint">Цены ориентировочные по актуальным публичным котировкам на 19.12.2026. Курс и ликвидность меняются, а на PS5 цены могут отличаться.</p>
+<div class="tablewrap"><table><thead><tr><th>Предмет</th><th>Стоимость за Tribute</th><th>Рыночная цена</th><th>Эффект / заметка</th></tr></thead><tbody><tr data-name="omen of resurgence" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Resurgence icon">
+    <defs><linearGradient id="g25" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g25)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Resurgence</b><small>Омен / книжка</small></div></div></td><td>90–270 Tribute</td><td class="price">~0.05 Divine</td><td>fully recover Life, Mana and Energy Shield at Low Life</td></tr><tr data-name="omen of refreshment" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Refreshment icon">
+    <defs><linearGradient id="g32" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g32)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Refreshment</b><small>Омен / книжка</small></div></div></td><td>90–270 Tribute</td><td class="price">~0.04 Divine</td><td>fully recover Flask and Charm charges at Low Life</td></tr><tr data-name="omen of greater exaltation" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Greater Exaltation icon">
+    <defs><linearGradient id="g39" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g39)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Greater Exaltation</b><small>Омен / книжка</small></div></div></td><td>90–270 Tribute</td><td class="price">~0.03 Divine</td><td>next Exalted Orb adds two random modifiers</td></tr><tr data-name="omen of the ancients" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of the Ancients icon">
+    <defs><linearGradient id="g46" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g46)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of the Ancients</b><small>Омен / книжка</small></div></div></td><td>90–270 Tribute</td><td class="price">~0.04 Divine</td><td>next Orb of Chance upgrades to a random Unique of the same item class</td></tr><tr data-name="omen of bartering" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Bartering icon">
+    <defs><linearGradient id="g53" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g53)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Bartering</b><small>Омен / книжка</small></div></div></td><td>90–270 Tribute</td><td class="price">~0.03 Divine</td><td>next vendor sale has a special gold-value interaction</td></tr><tr data-name="omen of gambling" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Gambling icon">
+    <defs><linearGradient id="g60" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g60)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Gambling</b><small>Омен / книжка</small></div></div></td><td>90–270 Tribute</td><td class="price">~0.01 Divine</td><td>next Gamble purchase has a chance to cost no Gold and not consume the Omen</td></tr><tr data-name="omen of amelioration" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Amelioration icon">
+    <defs><linearGradient id="g67" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g67)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Amelioration</b><small>Омен / книжка</small></div></div></td><td>700–1,900 Tribute</td><td class="price">~0.14 Divine</td><td>protects experience loss on death</td></tr><tr data-name="omen of sinistral exaltation" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Sinistral Exaltation icon">
+    <defs><linearGradient id="g74" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g74)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Sinistral Exaltation</b><small>Омен / книжка</small></div></div></td><td>700–1,900 Tribute</td><td class="price">~0.04 Divine</td><td>next Exalted Orb adds a prefix</td></tr><tr data-name="omen of dextral exaltation" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Dextral Exaltation icon">
+    <defs><linearGradient id="g81" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g81)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Dextral Exaltation</b><small>Омен / книжка</small></div></div></td><td>700–1,900 Tribute</td><td class="price">~0.05 Divine</td><td>next Exalted Orb adds a suffix</td></tr><tr data-name="omen of catalysing exaltation" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Catalysing Exaltation icon">
+    <defs><linearGradient id="g88" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g88)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Catalysing Exaltation</b><small>Омен / книжка</small></div></div></td><td>~2,500 Tribute</td><td class="price">~0.08 Divine</td><td>specialised Exalted crafting effect</td></tr><tr data-name="omen of the blessed" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of the Blessed icon">
+    <defs><linearGradient id="g95" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g95)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of the Blessed</b><small>Омен / книжка</small></div></div></td><td>3,500–6,500 Tribute</td><td class="price">~0.13 Divine</td><td>specialised crafting effect</td></tr><tr data-name="omen of sinistral crystallisation" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Sinistral Crystallisation icon">
+    <defs><linearGradient id="g102" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g102)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Sinistral Crystallisation</b><small>Омен / книжка</small></div></div></td><td>3,500–6,500 Tribute</td><td class="price">~0.16 Divine</td><td>next suitable Essence action targets prefixes</td></tr><tr data-name="omen of dextral crystallisation" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Dextral Crystallisation icon">
+    <defs><linearGradient id="g109" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g109)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Dextral Crystallisation</b><small>Омен / книжка</small></div></div></td><td>3,500–6,500 Tribute</td><td class="price">~0.27 Divine</td><td>next suitable Essence action targets suffixes</td></tr><tr data-name="omen of whittling" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Whittling icon">
+    <defs><linearGradient id="g116" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g116)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Whittling</b><small>Омен / книжка</small></div></div></td><td>3,500–6,500 Tribute</td><td class="price">~2.7 Divine</td><td>next Chaos Orb removes the lowest-level modifier</td></tr><tr data-name="omen of sanctification" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Sanctification icon">
+    <defs><linearGradient id="g123" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g123)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Sanctification</b><small>Омен / книжка</small></div></div></td><td>10,000–18,000 Tribute</td><td class="price">~1.15 Divine</td><td>next Divine Orb on a rare item Sanctifies it</td></tr><tr data-name="omen of sinistral erasure" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Sinistral Erasure icon">
+    <defs><linearGradient id="g130" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g130)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Sinistral Erasure</b><small>Омен / книжка</small></div></div></td><td>10,000–18,000 Tribute</td><td class="price">~2.3–2.4 Divine</td><td>next Chaos Orb removes only prefixes</td></tr><tr data-name="omen of dextral erasure" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Dextral Erasure icon">
+    <defs><linearGradient id="g137" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g137)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Dextral Erasure</b><small>Омен / книжка</small></div></div></td><td>10,000–18,000 Tribute</td><td class="price">~2.1 Divine</td><td>next Chaos Orb removes only suffixes</td></tr><tr data-name="omen of sinistral annulment" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Sinistral Annulment icon">
+    <defs><linearGradient id="g144" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g144)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Sinistral Annulment</b><small>Омен / книжка</small></div></div></td><td>10,000–18,000 Tribute</td><td class="price">~2.3–2.4 Divine</td><td>next Orb of Annulment removes only prefixes</td></tr><tr data-name="omen of dextral annulment" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Dextral Annulment icon">
+    <defs><linearGradient id="g151" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g151)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Dextral Annulment</b><small>Омен / книжка</small></div></div></td><td>10,000–18,000 Tribute</td><td class="price">~2.1 Divine</td><td>next Orb of Annulment removes only suffixes</td></tr><tr data-name="omen of chance" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Chance icon">
+    <defs><linearGradient id="g158" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g158)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Chance</b><small>Омен / книжка</small></div></div></td><td>10,000–18,000 Tribute</td><td class="price">~19 Divine*</td><td>next Orb of Chance does not destroy the item</td></tr><tr data-name="omen of chaotic monsters" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Chaotic Monsters icon">
+    <defs><linearGradient id="g165" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g165)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Chaotic Monsters</b><small>Омен / книжка</small></div></div></td><td>Not obtainable in 1.0</td><td class="price">Not obtainable</td><td>not in current 1.0 drop pool</td></tr><tr data-name="omen of chaotic rarity" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Chaotic Rarity icon">
+    <defs><linearGradient id="g172" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g172)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Chaotic Rarity</b><small>Омен / книжка</small></div></div></td><td>Not obtainable in 1.0</td><td class="price">Not obtainable</td><td>not in current 1.0 drop pool</td></tr><tr data-name="omen of chaotic quantity" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Chaotic Quantity icon">
+    <defs><linearGradient id="g179" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g179)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Chaotic Quantity</b><small>Омен / книжка</small></div></div></td><td>Not obtainable in 1.0</td><td class="price">Not obtainable</td><td>not in current 1.0 drop pool</td></tr><tr data-name="omen of chaotic effectiveness" data-type="omen"><td><div class="item"><div class="icon"><svg viewBox="0 0 72 84" role="img" aria-label="Omen of Chaotic Effectiveness icon">
+    <defs><linearGradient id="g186" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4b2e"/><stop offset="1" stop-color="#3d1e25"/></linearGradient></defs>
+    <path d="M9 9 Q9 5 14 5 H59 Q64 5 64 10 V74 Q64 78 59 78 H14 Q9 78 9 73Z" fill="url(#g186)" stroke="#d8b46a" stroke-width="2"/>
+    <path d="M16 13 H56 V69 H16Z" fill="none" stroke="#e9cf8d" stroke-width="1.3"/>
+    <path d="M22 22 Q36 11 50 22 Q36 35 22 22Z" fill="none" stroke="#f1d994" stroke-width="1.5"/>
+    <circle cx="36" cy="23" r="4" fill="#f4d98d"/>
+    <path d="M22 45 H50 M25 51 H47 M28 57 H44" stroke="#e9cf8d" stroke-width="1.5"/>
+    <text x="36" y="66" fill="#fff0c3" font-size="6" text-anchor="middle" font-family="Arial">OMEN</text></svg></div><div><b>Omen of Chaotic Effectiveness</b><small>Омен / книжка</small></div></div></td><td>Not obtainable in 1.0</td><td class="price">Not obtainable</td><td>not in current 1.0 drop pool</td></tr></tbody></table></div></section>
+<section id="uniqueSection"><h2>Уникальные предметы</h2><p class="hint">Не считай боссовый дроп единственными уникалками Ритуала. Смотри на источник конкретной награды.</p>
+<div class="tablewrap"><table><thead><tr><th>Уникальный предмет</th><th>Источник</th><th>Что делает / почему интересен</th><th>Оценка стоимости</th></tr></thead><tbody><tr data-name="any random unique" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Any random unique</b><small>Уникальный предмет</small></div></div></td><td>Favours window</td><td>Can appear as a random unique offer; there is no closed Ritual-only list.</td><td>Market value varies by item, roll, corruption and platform.</td></tr><tr data-name="headhunter" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Headhunter</b><small>Уникальный предмет</small></div></div></td><td>Tainted Ritual + Spreading Darkness</td><td>Belt. Tainted Ritual steers half of unique offers toward belts/charms/flasks.</td><td>Chase unique; check current trade listing and roll.</td></tr><tr data-name="mageblood" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Mageblood</b><small>Уникальный предмет</small></div></div></td><td>Rite of the Nameless + Hour of the Nameless; also Tainted Ritual</td><td>Rare chase offer; keep Tribute available to defer it.</td><td>Chase unique; price changes sharply.</td></tr><tr data-name="ingenuity" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Ingenuity</b><small>Уникальный предмет</small></div></div></td><td>King in the Mists</td><td>Belt; increases bonuses from both equipped rings.</td><td>Boss drop, not an ordinary Favours-only unique.</td></tr><tr data-name="from nothing" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>From Nothing</b><small>Уникальный предмет</small></div></div></td><td>King in the Mists</td><td>Jewel that allows allocation around a keystone without connecting to the tree.</td><td>Boss drop; value depends on socket/roll and passive layout.</td></tr><tr data-name="the burden of shadows" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>The Burden of Shadows</b><small>Уникальный предмет</small></div></div></td><td>King in the Mists</td><td>Staff with Sigil of Power and life-cost/chaos-damage interactions.</td><td>Boss drop; build-dependent value.</td></tr><tr data-name="pragmatism" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Pragmatism</b><small>Уникальный предмет</small></div></div></td><td>King in the Mists</td><td>Body armour with resistance and charm-slot trade-offs; grants Wildwood Empowerment.</td><td>Boss drop; check roll and current demand.</td></tr><tr data-name="vestige of darkness" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Vestige of Darkness</b><small>Уникальный предмет</small></div></div></td><td>The Bodach</td><td>Helmet; Chill/Freeze, Blind and Bodach presence interactions.</td><td>Guaranteed one unique from Bodach pool per kill; variable value.</td></tr><tr data-name="forgotten warden" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Forgotten Warden</b><small>Уникальный предмет</small></div></div></td><td>The Bodach</td><td>Body armour with Spirit Vessel and companion interactions.</td><td>Boss drop; build-dependent.</td></tr><tr data-name="sylvan&#x27;s effigy" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Sylvan&#x27;s Effigy</b><small>Уникальный предмет</small></div></div></td><td>The Bodach</td><td>Sceptre allowing companions of different types without the usual limit.</td><td>Boss drop; build-dependent.</td></tr><tr data-name="liminal coil" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Liminal Coil</b><small>Уникальный предмет</small></div></div></td><td>The Bodach</td><td>Wand with Coiling Bolts; curse-limit and added damage interactions.</td><td>Boss drop; build-dependent.</td></tr><tr data-name="periphery" data-type="unique"><td><div class="item"><div class="uniqueIcon">✦</div><div><b>Periphery</b><small>Уникальный предмет</small></div></div></td><td>The Bodach</td><td>Bow with elemental damage contributing to elemental ailments.</td><td>Boss drop; build-dependent.</td></tr></tbody></table></div></section>
+<section><h2>Как читать окно Favours</h2><div class="cards">
+<div class="card"><h3>Обычные уникалки</h3><p>Появляются случайно из общего пула. Если видишь уник за 1,000–10,000 Tribute, не пропускай автоматически: проверь название и рынок.</p></div>
+<div class="card"><h3>Spreading Darkness</h3><p>Направляет часть уникальных предложений к типам предметов конкретного Ritual: например Tainted чаще к поясам, амулетам? Проверяй тип Ритуала и текущую механику пассивки.</p></div>
+<div class="card"><h3>Rite of the Nameless</h3><p>С Hour of the Nameless появляются редкие предложения chase-уников, например Mageblood. Держи Tribute на defer.</p></div>
+<div class="card"><h3>Боссы</h3><p>King in the Mists и Bodach имеют отдельные таблицы дропа. Эти предметы не надо путать с обычными Favours.</p></div>
+</div></section>
+<section><h2>Источники и проверка цен</h2>
+<p class="hint">Перед продажей перепроверь цену на своём рынке. Цена из агрегатора не гарантирует, что предмет реально купят по этой цене.</p>
+<ul>
+<li><a href="https://poe2economy.com/economy/conquerors-of-wraeclast/omens/" target="_blank" rel="noopener">PoE2Economy · Omens</a> — котировки оменов, объём сделок и динамика.</li>
+<li><a href="https://poe2mt.com/economy/conquerorsofwraeclast/ritual" target="_blank" rel="noopener">PoE2 MultiTool · Ritual</a> — Currency Exchange, цены Ритуала.</li>
+<li><a href="https://conquestcapped.com/guides/path-of-exile-2/ritual-rewards/" target="_blank" rel="noopener">ConquestCapped · Ritual Rewards</a> — полный разбор Favours, уникалок, оменов и боссов.</li>
+<li><a href="https://www.poe2wiki.net/wiki/Ritual" target="_blank" rel="noopener">PoE2 Wiki · Ritual</a> — уровни Tribute и механика defer.</li>
+</ul></section>
+<footer>Иллюстрации книжек в этом каталоге нарисованы специально для сайта и служат визуальными метками, а не являются официальными игровыми иконками. Некоторые цены — оценочные диапазоны из агрегаторов; недоступные или неподтверждённые цены помечены отдельно. Дата среза: 19.12.2026.</footer>
+</main>
+<script>
+let filter='all';const buttons=[...document.querySelectorAll('nav button')],search=document.getElementById('search');
+function apply(){const q=search.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(r=>{const okType=filter==='all'||r.dataset.type===filter;const okText=r.dataset.name.includes(q)||r.innerText.toLowerCase().includes(q);r.classList.toggle('hidden',!(okType&&okText));});document.getElementById('omenSection').classList.toggle('hidden',filter==='unique');document.getElementById('uniqueSection').classList.toggle('hidden',filter==='omen');}
+buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));apply();}));search.addEventListener('input',apply);
+</script></body></html>
